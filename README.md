@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **Archived Repository — Looking for active development?**
+> This Krita Stable Diffusion plugin has been superseded by **AIRunner** (local AI art, voice, and LLM workstation) and **AIRunner Art**:
+> - **Desktop & Local Engine:** https://github.com/Capsize-Games/airunner
+> - **Web & Art Platform:** https://airunner.art
+
 # This plugin is no longer supported. Instead download my actively maintained A.I. Runner - a free Stable Diffusion interface.
 
 [![image](https://user-images.githubusercontent.com/25737761/214990670-46d725d0-3258-47a6-8af8-57e5997b10b7.png)](https://capsizegames.itch.io/ai-runner?v=2)
